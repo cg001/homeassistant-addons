@@ -1,6 +1,6 @@
 
 name: Tankdaten Übersicht v0.3.0
-version: "0.3.0"
+version: "0.3.1"
 slug: tankdata_summary_v0_3_0
 description: Anzeige der letzten Tanktransaktionen mit Webinterface
 arch:
@@ -25,13 +25,13 @@ options:
   sftp_host: "192.168.5.205"
   sftp_port: 22
   sftp_username: "tankdaten"
-  sftp_password: "fsv2000"
+  sftp_password: ""
   sftp_directory: "/diskc/datatransfers/Upload/Data"
   refresh_interval: 3600
   mqtt_broker: "core-mosquitto"
   mqtt_port: 1883
   mqtt_username: "mqtt_loau"
-  mqtt_password: "loau_685"
+  mqtt_password: ""
   max_transactions: 50
 schema:
   sftp_host: str
