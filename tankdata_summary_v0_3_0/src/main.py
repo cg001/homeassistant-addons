@@ -16,7 +16,7 @@ app.config['APPLICATION_ROOT'] = '/'
 app.config['PREFERRED_URL_SCHEME'] = 'https'
 
 # Enable debug mode for more detailed error messages
-app.debug = True
+app.debug = False  # kein Reloader: sonst zweiter Prozess mit gleicher MQTT-client_id
 
 # Simplified headers for iframe compatibility
 def add_cors_headers(response):
@@ -293,4 +293,4 @@ if __name__ == "__main__":
     refresh_thread.start()
 
     # Start the Flask app with SSL disabled to avoid SSL errors
-    app.run(host="0.0.0.0", port=8088, ssl_context=None)
+    app.run(host="0.0.0.0", port=8088, ssl_context=None, debug=False, use_reloader=False)
