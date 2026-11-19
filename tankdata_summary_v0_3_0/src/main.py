@@ -1,4 +1,5 @@
 import os
+import socket
 import paramiko
 import xml.etree.ElementTree as ET
 from flask import Flask, render_template_string, request, redirect, url_for, jsonify, make_response
@@ -42,12 +43,13 @@ SFTP_PASS = os.getenv("SFTP_PASS")
 SFTP_DIR = os.getenv("SFTP_DIR")
 REFRESH_INTERVAL = int(os.getenv("REFRESH_INTERVAL", "60"))  # Default to 60 seconds
 MAX_TRANSACTIONS = int(os.getenv("MAX_TRANSACTIONS", "10"))  # Default to 10 transactions
+SFTP_TIMEOUT = int(os.getenv("SFTP_TIMEOUT", "20"))  # Sekunden; ohne Zeitlimit hing der Abruf nach einem Netzausfall dauerhaft (10.11.2026)
 
 # MQTT-Konfiguration
 MQTT_BROKER = os.getenv("MQTT_BROKER", "core-mosquitto")
 MQTT_PORT = int(os.getenv("MQTT_PORT", 1883))
 MQTT_USERNAME = os.getenv("MQTT_USERNAME", "mqtt_loau")
-MQTT_PASSWORD = os.getenv("MQTT_PASSWORD", "loau_685")
+MQTT_PASSWORD = os.getenv("MQTT_PASSWORD", "")  # kommt aus den Add-on-Optionen, kein Standardpasswort im Code
 MQTT_TOPIC = "tankdaten"
 
 # MQTT message handler
@@ -109,10 +111,17 @@ def fetch_newest_files():
     # Aktualisiere den Zeitstempel immer, unabhängig vom Ergebnis
     last_update = datetime.now().strftime("%d.%m.%Y, %H:%M:%S")
     
+    transport = None
     try:
-        transport = paramiko.Transport((SFTP_HOST, SFTP_PORT))
+        # Verbindung mit Zeitlimits: Ist das Tankterminal nicht erreichbar oder bricht die
+        # Leitung ab, endet der Versuch nach SFTP_TIMEOUT Sekunden statt ewig zu warten.
+        sock = socket.create_connection((SFTP_HOST, SFTP_PORT), timeout=SFTP_TIMEOUT)
+        transport = paramiko.Transport(sock)
+        transport.banner_timeout = SFTP_TIMEOUT
+        transport.auth_timeout = SFTP_TIMEOUT
         transport.connect(username=SFTP_USER, password=SFTP_PASS)
         sftp = paramiko.SFTPClient.from_transport(transport)
+        sftp.get_channel().settimeout(SFTP_TIMEOUT)
         sftp.chdir(SFTP_DIR)
 
         # Sortiere Dateien nach Änderungsdatum, neueste zuerst
@@ -202,6 +211,11 @@ def fetch_newest_files():
         return True
     except Exception as e:
         print("❌ Fehler beim SFTP-Zugriff:", str(e))
+        try:
+            if transport is not None:
+                transport.close()
+        except Exception:
+            pass
         # Auch bei Fehlern die aktuellen Daten mit neuem Zeitstempel senden
         with data_lock:
             if xml_data_list:
