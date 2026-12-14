@@ -1,6 +1,6 @@
 
 name: Tankdaten Übersicht v0.3.0
-version: "0.3.2"
+version: "0.3.3"
 slug: tankdata_summary_v0_3_0
 description: Anzeige der letzten Tanktransaktionen mit Webinterface
 arch:
