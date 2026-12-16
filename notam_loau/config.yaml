@@ -1,0 +1,31 @@
+name: NOTAM LOAU
+version: "0.1.0"
+slug: notam_loau
+description: >-
+  Holt das öffentliche NOTAM-Briefing der FIR Wien (Austro Control) und stellt
+  die NOTAMs im Umkreis von LOAU als Sensor sensor.notam_loau bereit.
+  Nur zur Information, keine Flugvorbereitung.
+url: https://github.com/cg001/homeassistant-addons/tree/main/notam_loau
+arch:
+  - amd64
+  - aarch64
+init: false
+homeassistant_api: true
+options:
+  quelle_url: "https://hbr3-ops-pilot.austrocontrol.at/briefing/public"
+  intervall_minuten: 30
+  breite: 48.4094
+  laenge: 16.1911
+  radius_km: 60
+  nahe_orte: "LOAU,LOXT,LOWW,LOAN,LOAV,LOAG,LOAS,LOAD,LOBU"
+  nahe_stichworte: "STOCKERAU,TULLN,LANGENLEBARN,KORNEUBURG,HOLLABRUNN,KREMS,FELIXDORF,ALLENTSTEIG,SANKT POELTEN,ST. POELTEN"
+  entity_id: "sensor.notam_loau"
+schema:
+  quelle_url: url
+  intervall_minuten: int(15,1440)
+  breite: float
+  laenge: float
+  radius_km: int(1,500)
+  nahe_orte: str
+  nahe_stichworte: str
+  entity_id: match(^sensor\.[a-z0-9_]+$)
