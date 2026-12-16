@@ -1,0 +1,897 @@
+                                     Briefing Bulletin
+                               Austrocontrol - Homebriefing3
+                           Email: XXXXXXXXXXXX@XXXXXXXXXXXXX.XX
+                                   Phone:+XX XXXXX XXXX
+
+
+
+            Pre-Flight
+           Information         VALIDITY (UTC):
+            Bulletin:          16 Dec 2026 08:13 - 17 Dec 2026 08:13
+                  AREA
+        PIB Id:                LOWW2612160262
+        From H3 sent to:       fromServer
+        Service Type:          FULL
+        Generated:             16 Dec 2026 Time: 08 13 UTC
+        Flight rules:          IFR/VFR
+        Briefing includes:     NOTAM/SNOWTAM/BIRDTAM/ASHTAM
+        Contents:              En-route, Warnings, including miscellaneous information
+        Information
+        included:
+                               Military, International
+
+        Vertical Limits:       Lower 0 FL / Upper 660 FL
+
+
+        FIR: LOVV
+
+
+     The new Homebriefing system is currently being introduced as part of a familiarisation phase.
+     Its use is strictly limited to testing, training, evaluation, familiarisation and feedback
+     purposes. The system is not authorised for operational use, including operational flight
+     preparation, flight plan submission, flight dispatch, navigation, weather assessment or any
+     other operational flight-related decisions. It may access operational data sources and allows
+     users to save configurations for future operational use. Operational flight preparation must
+     continue to be carried out using the current approved Homebriefing system at homebriefing.com.
+
+
+        LEGEND
+        + NOTAM not older than 250 days
+        * Different from original
+        - Beginning of the message
+
+        ENROUTE
+        LOVV
+
+    +     NTM: A3289/26
+          A) LOCATION: LOVV
+          B) FROM: 16 Dec 2026 08:50                              C) TO: 16 Dec 2026 10:00
+          E) MILITARY TRAINING AREA MTA ISCHL ACTIVATED:
+          REF AIP AUSTRIA, ENR 5.2-3.
+          FOR DETAILED INFORMATION ABOUT ACTIVITY CONTACT
+          WIEN INFORMATION FREQ 124.400MHZ, FREQ 134.625MHZ OR
+          MILITARY RADAR FREQ 131.030MHZ
+          F) LOWER LIMIT: FL125
+          G) UPPER LIMIT: FL515
+
+    +     NTM: A3288/26
+          A) LOCATION: LOVV
+          B) FROM: 16 Dec 2026 12:20                              C) TO: 16 Dec 2026 17:50
+          D) SCHEDULE: 1220-1340 1630-1750
+          E) MILITARY TRAINING AREA MTA SCHOBER ACTIVATED:
+          REF AIP AUSTRIA, ENR 5.2-6.
+          FOR DETAILED INFORMATION ABOUT ACTIVITY CONTACT
+          WIEN INFORMATION FREQ 124.400MHZ, FREQ 134.625MHZ OR
+          MILITARY RADAR FREQ 131.030MHZ.
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                            Page 1 of 12
+        F) LOWER LIMIT: FL105
+        G) UPPER LIMIT: FL245
+
+    +   NTM: A3276/26
+        A) LOCATION: LOVV
+        B) FROM: 14 Dec 2026 14:15                            C) TO: 17 Dec 2026 19:00
+        D) SCHEDULE: 14 1415-1900, 16-17 0800-1900
+        E) DANGER AREA ALLENTSTEIG - LOD25A - ACTIVATED:
+        484530N 0151100E - 484430N 0152200E - 484135N 0153125E -
+        483730N 0153355E - 483530N 0152700E - 483630N 0151000E -
+        484330N 0150500E - 484530N 0151100E.
+        REF AIP AUSTRIA ENR 5.1-17
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL095
+
+    +   NTM: A3254/26
+        A) LOCATION: LOVV
+        B) FROM: 12 Dec 2026 00:00                            C) TO: 05 Mar 2027 23:59
+        E) FOR EN-ROUTE OPERATIONS THE RESPECTIVE VOR SHALL BE SELECTED FOR
+        NAVIGATION INSTEAD OF THE NDB IN CASE OF HOMONYMOUS IDENTIFIERS.
+        THIS APPLIES TO KFT.
+        FLIGHT CREWS ARE ADVISED TO MONITOR THE CORRECT SELECTION OF THE VOR
+        FOR EN-ROUTE OPERATIONS. IN CASE THE USAGE OF THE RESPECTIVE NDB IS
+        REQUIRED, ATC SHALL BE INFORMED UPON INITIAL CONTACT.
+
+
+    +   NTM: A3249/26
+        A) LOCATION: LOVV
+        B) FROM: 14 Dec 2026 08:00                            C) TO: 16 Dec 2026 14:30
+        D) SCHEDULE: DAILY 0800-1430
+        E) RESTRICTED AREA FELIXDORF - LOR2B - ACTIVATED:
+        REF AIP AUSTRIA ENR 5.1-2.
+        FOR DETAILED INFORMATION ABOUT ACTIVITY CONTACT
+        WIEN INFORMATION FREQ 118.525MHZ
+        F) LOWER LIMIT: FL025
+        G) UPPER LIMIT: FL055
+
+
+    +   NTM: A3234/26
+        A) LOCATION: LOVV
+        B) FROM: 17 Dec 2026 07:00                            C) TO: 17 Dec 2026 19:00
+        E) DANGER AREA SEETALERALPE - LOD24 - ACTIVATED:
+        470700N 0143050E - 470406N 0143315E - 470600N 0143800E -
+        470800N 0143800E - 470800N 0143604E - 470800N 0143111E -
+        470730N 0143025E - 470700N 0143050E.
+        REF AIP AUSTRIA ENR 5.1-16
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL095
+
+
+    +   NTM: A3233/26
+        A) LOCATION: LOVV
+        B) FROM: 16 Dec 2026 07:00                            C) TO: 16 Dec 2026 19:00
+        E) DANGER AREA SEETALERALPE - LOD24 - ACTIVATED:
+        470700N 0143050E - 470406N 0143315E - 470600N 0143800E -
+        470800N 0143800E - 470800N 0143604E - 470800N 0143111E -
+        470730N 0143025E - 470700N 0143050E.
+        REF AIP AUSTRIA ENR 5.1-16
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL135
+
+    +   NTM: A3228/26
+        A) LOCATION: LOVV
+        B) FROM: 15 Dec 2026 11:00                            C) TO: 16 Dec 2026 12:00
+        D) SCHEDULE: 15 1100-1800, 16 0700-1200
+        E) DANGER AREA HOCHFILZEN - LOD22 - ACTIVATED:
+        473130N 0123600E - 473000N 0124320E - 472700N 0124130E -
+
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                        Page 2 of 12
+        472830N 0123730E - 473130N 0123600E.
+        REF AIP AUSTRIA ENR 5.1-16
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL075
+
+
+    +   NTM: A3211/26
+        A) LOCATION: LOWI
+        B) FROM: 11 Dec 2026 05:00                            C) TO: 11 Mar 2027 11:00
+        E) CRANE ERECTED AT SERLESWEG 17, 6161 NATTERS
+        PSN: 471418N 0112254E
+        ELEV: 774M/2540FT AMSL
+        HEIGHT ABOVE GND: 34M/112FT AGL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+
+
+    +   NTM: A3173/26
+        A) LOCATION: LOVV
+        B) FROM: 01 Dec 2026 07:00                            C) TO: 31 Dec 2026 15:30
+        E) SER HOURS OF MILITARY CONTROL CENTER MCC (WIEN) ARE:
+        DEC 01 0700-1530
+        DEC 02 0700-1530
+        DEC 03 0700-1530
+        DEC 04 0700-1400
+        DEC 05 0800-1400
+        DEC 06 0800-1400
+        DEC 07 0700-1530
+        DEC 08 0800-1400
+        DEC 09 0700-1530
+        DEC 10 0700-1530
+        DEC 11 0700-1400
+        DEC 12 0800-1400
+        DEC 13 0800-1400
+        DEC 14 0700-1530
+        DEC 15 0700-1530
+        DEC 16 0700-1530
+        DEC 17 0700-1530
+        DEC 18 0700-1400
+        DEC 19 0800-1400
+        DEC 20 0800-1400
+        DEC 21 0700-1530
+        DEC 22 0700-1530
+        DEC 23 0700-1530
+        DEC 24 0700-1400
+        DEC 25 0800-1400
+        DEC 26 0800-1400
+        DEC 27 0800-1400
+        DEC 28 0700-1530
+        DEC 29 0700-1530
+        DEC 30 0700-1530
+        DEC 31 0700-1530
+        REF AIP AUSTRIA, ENR 1.1, ITEM 2.8.2.4.2.
+
+
+    +   NTM: A3019/26
+        A) LOCATION: LOWG
+        B) FROM: 14 Nov 2026 15:30                            C) TO: 10 Jan 2027 21:00
+        D) SCHEDULE: DAILY 1530-2100
+        E) USE CAUTION: LIGHT INSTALLATION AT SCHWARZLSEE 465847N 0152538E
+        POSSIBLE VISUAL DISTRACTION OR GLARE FOR AIRCRAFT IN THE VICINITY OF
+        AD LOWG.
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: UNL
+
+
+    +   NTM: A2992/26
+        A) LOCATION: LOWS
+        B) FROM: 11 Nov 2026 12:00                            C) TO: 09 Feb 2027 12:00
+        E) CRANE ERRECTED AT KAINDLSTRASSE 2 5071 WALS
+        PSN: 474927N 0125957E
+        MAX ELEV: 482M / 1582FT AMSL
+        MAX HGT: 57,35M / 189FT AGL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+        CONTENT WILL BE INCORPORATED IN AIP SUP
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                        Page 3 of 12
+    +   NTM: A2989/26
+        A) LOCATION: LOWK
+        B) FROM: 11 Nov 2026 06:00                            C) TO: 08 Feb 2027 08:00
+        E) AD LOWK:
+        TOWER K1 CRANE ERECTED AT RAIFFEISENPLATZ 1,
+        KLAGENFURT.
+        PSN 463741.3N 0141844.0E.
+        MAX ELEV 491.25M / 1612FT AMSL.
+        MAX HGT 44.45M / 146FT AGL.
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+        CONTENT WILL BE INCORPORATED IN AIP SUP
+
+
+    +   NTM: A2988/26
+        A) LOCATION: LOWK
+        B) FROM: 11 Nov 2026 08:00                            C) TO: 08 Feb 2027 08:00
+        E) AD LOWK:
+        TOWER K2 CRANE ERECTED AT RAIFFEISENPLATZ 1,
+        KLAGENFURT.
+        PSN: 463743N 0141843E
+        MAX ELEV: 503.84M / 1653FT AMSL.
+        MAX HGT: 65.77M / 216FT AGL.
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+        CONTENT WILL BE INCORPORATED IN AIP SUP
+
+
+    +   NTM: A2954/26
+        A) LOCATION: LOWI
+        B) FROM: 05 Nov 2026 17:50                            C) TO: 03 Feb 2027 23:59
+        E) CRANE ERECTED AT NOCKWEG 1, 6161 NATTERS
+        PSN: 471403N 0112227E
+        ELEV: 842M/2763FT AMSL
+        MAX HGT: 45M/148FT AGL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+
+        CONTENT WILL BE INCORPORATED IN AIP SUP
+
+
+    +   NTM: A2943/26
+        A) LOCATION: LOVV
+        B) FROM: 26 Nov 2026 00:00                            C) TO: 24 Dec 2026 23:59
+        E) REF AIP AUSTRIA, GEN 3.4 ITEM 3.4.
+        INCREASED CPDLC USAGE WILL BE ENDEAVOURED BY ATC IN THE AREA OF
+        RESPONSIBILITY OF ACC WIEN, APP LOWG, APP LOWI, APP LOWK, APP LOWL,
+        APP LOWS AND APP LOWW.
+        ALL DATA LINK EQUIPPED AIRCRAFT (CPDLC ATN VDL MODE 2) ARE REQUESTED
+        TO LOG ON TO ACC WIEN / APP GRAZ / APP INNSBRUCK / APP KLAGENFURT /
+        APP LINZ / APP SALZBURG / APP WIEN.
+        THE DATA LINK ADDRESS IS LOVV.
+        FLIGHT CREWS SHALL EXPECT TO RECEIVE UPLINK MESSAGES ESPECIALLY IN
+        SITUATIONS OF HIGH RTF FREQUENCY LOAD AND ARE REQUESTED TO REACT TO
+        THEM ASAP.
+
+
+    +   NTM: A2836/26
+        A) LOCATION: LOWL
+        B) FROM: 22 Oct 2026 10:30                            C) TO: 14 Jan 2027 12:00
+        E) CRANE ERECTED AT HOERSCHING
+        PSN:481314N 0141060E
+        MAX HEIGHT 26M/86FT AGL
+        ELEVATION 323M/1160FT MSL
+        OBST DAY AND NIGHT MARKED
+
+
+    +   NTM: A2828/26
+        A) LOCATION: LOWI
+        B) FROM: 02 Nov 2026 07:00                            C) TO: 29 Jan 2027 10:00
+        E) CRANE ERECTED AT PSN: 471609N 0112207E (SADRACHSTRASSE 5, 6020
+        INNSBRUCK)
+        ELEV: 701M/2300FT AMSL
+        HEIGHT ABOVE GND: 26M/86FT AGL
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                        Page 4 of 12
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+
+
+    +   NTM: A2595/26
+        A) LOCATION: LOWI
+        B) FROM: 29 Sep 2026 12:45                            C) TO: 30 Nov 2027 23:00
+        E) CRANE ERECTED AT LOEFFLERWEG 18, 6020 INNSBRUCK
+        PSN: 471639N 0112335E
+        ELEV: 655M/2149FT AMSL
+        HEIGHT: 25M/82FT AGL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+
+
+    +   NTM: A2594/26
+        A) LOCATION: LOWI
+        B) FROM: 29 Sep 2026 12:45                            C) TO: 28 Dec 2026 09:00
+        E) CRANE ERECTED AT GARTENWEG 34 AND GARTENWEG 40, 6161 NATTERS
+        PSN: 471419N 0112239E
+        ELEV: 797M/2615FT AMSL
+        HEIGHT: 30M/99FT AGL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+
+
+    +   NTM: A2526/26
+        A) LOCATION: LOVV
+        B) FROM: 23 Sep 2026 00:00                            C) TO: 22 Dec 2026 23:59
+        E) MILITARY TRAINING AREA - MURTAL (MUT) - ESTABLISHED.
+        LATERAL LIMITS:
+        475145.00N 0141828.00E - 475141.00N 0142433.00E -
+        475126.00N 0144233.00E - 475001.00N 0153044.00E -
+        474903.00N 0153436.00E - 474806.44N 0153821.75E -
+        464312.41N 0150033.45E - 463551.30N 0143344.35E -
+        464117.86N 0141150.72E - 470355.38N 0135248.00E -
+        475145.00N 0141828.00E.
+        LOWER LIMIT: FL145.
+        UPPER LIMIT: FL285.
+        ACTUAL TIME OF ACTIVATION WILL BE ANNOUNCED BY SEPERATE NOTAM.
+        REF AIP AUSTRIA ENR 5.2.
+        F) LOWER LIMIT: FL145
+        G) UPPER LIMIT: FL285
+
+    +   NTM: A2522/26
+        A) LOCATION: LOVV
+        B) FROM: 23 Sep 2026 00:00                            C) TO: 22 Dec 2026 23:59
+        E) MILITARY TRAINING AREA - MACH AREA VIENNA (MAV) - ESTABLISHED.
+        AREA WITH COORDINATES:
+        484850N 0150855E - 483950N 0160200E - 483850N 0164310E -
+        482215N 0164210E - 480320N 0165320E - 474810N 0162455E -
+        465450N 0155705E - 463815N 0134100E - 464030N 0130910E -
+        464855N 0122505E - 470720N 0121745E - 471045N 0120050E -
+        473240N 0120855E - 473450N 0123710E - 472405N 0125750E -
+        472550N 0130610E - 474140N 0131150E - 480405N 0125555E -
+        483015N 0135025E - 482950N 0144105E - 484850N 0150855E
+        EFFECTIVENESS WILL BE ANNOUNCED BY NOTAM.
+        REF AIP AUSTRIA ENR 5.2.
+        F) LOWER LIMIT: FL405
+        G) UPPER LIMIT: FL660
+
+
+    +   NTM: B2793/26
+        A) LOCATION: LOLA
+        B) FROM: 16 Dec 2026 06:00                            C) TO: 17 Dec 2026 19:00
+        E) CRANE ERECTED NEAR HELIPORT LOLA
+        PSN: APRX 180M NORTH EAST FROM LOLA
+        ELEV: 337M/1106FT AMSL
+        MAX HGT: 55M/181FT AGL
+
+
+    +   NTM: B2792/26
+        A) LOCATION: LOVV
+        B) FROM: 16 Dec 2026 00:00                            C) TO: 15 Mar 2027 23:59
+
+
+Generated at 2026-12-16 08:13 UTC                                                        Page 5 of 12
+        E) UAS BVLOS FLIGHTS IN SPECIFIC CATEGORY IN THE AREA OF SKI RESORT
+        SCHLADMING/PLANAI NEAR HELIPORT LOGD. DRONE HAS BEEN EQUIPPED WITH
+        FLARM TRANSPONDER.
+        PSN 472217N 134326E
+        RADIUS 2.1NM
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL004
+
+    +   NTM: B2788/26
+        A) LOCATION: LOVV
+        B) FROM: 16 Dec 2026 00:00                             C) TO: 15 Mar 2027 23:59
+        E) UAS BVLOS FLIGHTS IN SPECIFIC CATEGORY IN THE AREA OF SKI RESORT
+        FISS. DRONE HAS BEEN EQUIPPED WITH FLARM TRANSPONDER
+        PSN 470418N 0103611E
+        RADIUS 2.2NM
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL004
+
+    +   NTM: B2784/26
+        A) LOCATION: LOVV
+        B) FROM: 16 Dec 2026 00:00                             C) TO: 15 Mar 2027 23:59
+        E) UAS BVLOS FLIGHTS IN SPECIFIC CATEGORY IN THE AREA OF SKI RESORT
+        FLACHAU. DRONE HAS BEEN EQUIPPED WITH FLARM TRANSPONDER
+        PSN 471947N 0132113E
+        RADIUS 2.49NM
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL004
+
+
+    +   NTM: B2782/26
+        A) LOCATION: LOVV
+        B) FROM: 16 Dec 2026 00:00                            C) TO: 15 Mar 2027 23:59
+        E) UAS BVLOS FLIGHTS IN SPECIFIC CATEGORY IN THE AREA OF ALLAND.
+        DRONE HAS BEEN EQUIPPED WITH FLARM TRANSPONDER
+        PSN 480252N 0160549E
+        RADIUS 3.55NM
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL004
+
+
+    +   NTM: B2777/26
+        A) LOCATION: LOPL
+        B) FROM: 15 Dec 2026 00:00                             C) TO: 15 Mar 2027 12:00
+        E) CRANE ERECTED 35M S OF HLP LOPL
+        PSN: 481756N 0141719E
+        ELEV: 299M/981FT AMSL
+        MAX HGT: 38M/125FT AGL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+        APPROACH SECTORS CHANGED REF NOTAM B2776/26
+
+
+    +   NTM: B2766/26
+        A) LOCATION: LOXZ
+        B) FROM: 11 Dec 2026 11:31                             C) TO: 05 Mar 2027 11:00
+        E) OBSTACLE LIGHT ON NDB ZW U/S.
+        PSN: 471152N 0144521E
+        HGT: 37.5M/123FT AGL
+        MAX ELEV: 739.5M/2426FT AMSL
+
+
+    +   NTM: B2758/26
+        A) LOCATION: LOXZ
+        B) FROM: 11 Dec 2026 11:31                             C) TO: 05 Mar 2027 11:00
+        E) NDB ZW 418KHZ U/S
+
+
+    +   NTM: B2748/26
+        A) LOCATION: LOBU
+        B) FROM: 14 Dec 2026 05:00                             C) TO: 16 Dec 2026 17:00
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                         Page 6 of 12
+        D) SCHEDULE: DAILY 0500-1700
+        E) MOBILE CRANE ERECTED NEAR HLP LOBU
+        PSN: 481021N 0162043E
+        ELEV: 256M/840FT AMSL
+        MAX HGT: 40M/132FT AGL
+        OBST DAY AND NIGHT MARKED: NO
+        APPROACH/DEPARTURE SECTOR TEMPORARY AFFECTED
+
+
+    +   NTM: B2739/26
+        A) LOCATION: LOVV
+        B) FROM: 14 Dec 2026 06:30                            C) TO: 18 Dec 2026 14:30
+        D) SCHEDULE: 14 0630-1700, 15 0630-2200, 16 17 0630-1700, 18 0630-1430
+        E) DANGER AREA MARWIESEN - LOD28 - ACTIVATED:
+        RADIUS 1NM AROUND 464100N 0133800E
+        REF AIP AUSTRIA ENR 5.1-18
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL075
+
+    +   NTM: B2733/26
+        A) LOCATION: LOXN
+        B) FROM: 09 Dec 2026 07:40                            C) TO: 15 Jan 2027 16:00
+        E) MOBILE CRANE ERECTED SOUTH OF APP SEC 32L
+        ELEV: 296M/971FT AMSL
+        MAX HGT: 25M/82FT AGL
+
+
+    +   NTM: B2712/26
+        A) LOCATION: LOVV
+        B) FROM: 04 Dec 2026 06:32                            C) TO: 08 Feb 2027 11:00
+        E) 1 OF 3 OBSTACLE LIGHTS OF STACK 'MAGNESITWERK HOCHFILZEN' OUT OF
+        SERVICE.
+        LOCATION: HOCHFILZEN/DISTRICT KITZBUEHEL
+        COORDINATES: 472806N 0123754E
+        ELEV: 1080M/3542FT AMSL
+        MAX HGT: 107M/350FT AGL
+        DAY MARKING: YES
+        NIGHT MARKING: YES
+
+
+    +   NTM: B2679/26
+        A) LOCATION: LOXZ
+        B) FROM: 02 Dec 2026 11:25                            C) TO: 19 Feb 2027 11:00
+        E) TOWERCRANE ERECTED AREA ZELTWEG LEBENSKREIS-APOTHEKE.
+        PSN: 471132N 0144430E
+        HGT: 35M/115FT AGL
+        MAX ELEV: 713M/2340FT AMSL
+        OBSTACLE DAY AND NGT MARKED
+
+
+    +   NTM: B2678/26
+        A) LOCATION: LOXZ
+        B) FROM: 02 Dec 2026 09:09                            C) TO: 18 Dec 2026 11:00
+        E) CRANE ERECTED ZELTWEG AREA FARRACH SEPERO.
+        PSN: 471148N 0144404E
+        HGT: 30M/99FT AGL
+        MAX ELEV: 713M/2339FT AMSL
+        OBSTACLE DAY AND NGT MARKED
+
+
+    +   NTM: B2659/26
+        A) LOCATION: LOVV
+        B) FROM: 01 Dec 2026 10:01                            C) TO: 07 Jan 2027 12:00
+        E) OBSTACLE LIGHTS OF WINDMILL FARM 'SCHARNDORF 1' OUT OF SERVICE.
+        LOCATION: SCHARNDORF/DISTRICT BRUCK AN DER LEITHA
+        COORDINATES: 480558N 0164550E
+        ELEV: 330M/1081FT AMSL
+        MAX HGT: 140M/459FT AGL
+        DAY MARKING: YES
+
+
+    +   NTM: B2658/26
+        A) LOCATION: LOVV
+
+
+Generated at 2026-12-16 08:13 UTC                                                        Page 7 of 12
+        B) FROM: 01 Dec 2026 09:50                              C) TO: 23 Feb 2027 08:00
+        E) WINDMAST 'SCHWAIGEN' ERECTED AREA DISTRICT ERL
+        PSN: 474156N 0120956E
+        ELEV: 551M/1808FT AMSL
+        MAX HGT: 88M/289FT AGL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+        CONTENT WILL BE INCORPORATED IN AIP SUP
+
+
+    +   NTM: B2644/26
+        A) LOCATION: LOVV
+        B) FROM: 30 Nov 2026 13:31                              C) TO: 26 Feb 2027 10:00
+        E) OBSTACLE LIGHTS OF WINDPARK 'LICHTENEGG - PESENDORF' OUT OF
+        SERVICE.
+        LOCATION: LICHTENEGG / DISTRICT WIENER NEUSTADT(LAND)
+        COORDINATES: 473631N 0161213E
+        ELEV: 905M/2968FT AMSL
+        MAX HGT: 100M/328FT AGL
+        DAY MARKING: YES
+
+
+    +   NTM: B2594/26
+        A) LOCATION: LOVV
+        B) FROM: 26 Nov 2026 09:24                              C) TO: 18 Feb 2027 14:00
+        D) SCHEDULE: TUE-THU 0700-1400
+        E) UNMANNED AIRCRAFT FLIGHTS IN LOW LEVEL BETWEEN OBERTRUM AND
+        STRASSWALCHEN WITH TRANSPONDER (RAIN-03)
+        OPERATOR +XX XXX XXXX XXXX
+        AREA:
+        SCHOENGUMPRECHTLING 475444N 0130448E
+        MOEDLHAM 475528N 0130531E
+        SCHLEEDORF 475659N 0130834E
+        MOELKHAM 475750N 0130810E
+        TANNBERG 475852N 0131053E
+        STRASSWALCHEN 475902N 0131441E
+
+        LOW LEVEL 80M/263FT AGL
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL035
+
+
+    +   NTM: B2576/26
+        A) LOCATION: LOVV
+        B) FROM: 25 Nov 2026 00:00                              C) TO: 17 Feb 2027 23:59
+        E) EISER/SCHRALL / AREA ZIRKNITZTAL-CABLEWAY FOR MATERIAL TRANSPORT
+        - OBST NOT MARKED.
+         COORDINATES:         MAX HGT ABOVE GND:       ELEV AT THE BASE:
+        470034N 0125639E                                 1773M/5817FT
+                                   40M/131FT
+        470054N 0125615E                                2200M/7218FT.
+
+
+    +   NTM: B2567/26
+        A) LOCATION: LOBU
+        B) FROM: 01 Dec 2026 06:00                              C) TO: 23 Dec 2026 18:00
+        D) SCHEDULE: MON-FRI 0600-1800
+        E) CRANE ERECTED AT LOBU
+        PSN: 481028N 0162037E (APRX 190M NW OF HLP)
+        ELEV: 260M/853FT AMSL
+        MAX HGT: 49M/161FT AGL
+        OBST DAY MARKED: NO
+        OBST NIGHT MARKED: YES
+
+
+    +   NTM: B2541/26
+        A) LOCATION: LOVV
+        B) FROM: 23 Nov 2026 00:00                              C) TO: 18 Dec 2026 23:59
+        E) OBSTACLE LIGHTS OF WINDPARK 'SOBOTH-EIBISWALD' OUT OF SERVICE.
+        LOCATION: SOBOTH / DISTRICT DEUTSCHLANDSBERG
+        COORDINATES: 464157N 0150414E
+                     464206N 0150347E
+                     464215N 0150331E
+                     464222N 0150303E
+                     464234N 0150301E
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                          Page 8 of 12
+                     464227N 0150239E
+                     464236N 0150221E
+                     464240N 0150244E
+                     464251N 0150243E
+                     464319N 0150240E
+                     464332N 0150223E
+                     464212N 0150251E
+                     464155N 0150246E
+                     464142N 0150245E
+                     464142N 0150207E
+        ELEV: 1706M/5596FT AMSL
+        MAX HGT: 230M/755FT AGL
+        DAY MARKING: NO
+
+
+    +   NTM: B2540/26
+        A) LOCATION: LOVV
+        B) FROM: 21 Nov 2026 00:00                            C) TO: 18 Dec 2026 23:59
+        E) OBSTACLE LIGHTS OF WINDPARK 'FREILAENDERALM 2' OUT OF SERVICE.
+        LOCATION: FREILAENDERALM / DISTRICT DEUTSCHLANDSBERG
+        COORDINATES: 465611N 0150225E
+                     465559N 0150241E
+                     465541N 0150321E
+                     465538N 0150341E
+                     465522N 0150400E
+                     465511N 0150418E
+                     465501N 0150437E
+                     465454N 0150407E
+                     465455N 0150340E
+                     465458N 0150314E
+                     465522N 0150241E
+                     465503N 0150229E
+                     465448N 0150240E
+                     465438N 0150429E
+                     465515N 0150336E
+        ELEV: 1725M/5661FT AMSL
+        MAX HGT: 232M/761FT AGL
+        DAY MARKING: YES
+
+
+    +   NTM: B2524/26
+        A) LOCATION: LOPT
+        B) FROM: 24 Nov 2026 00:00                             C) TO: 22 Feb 2027 23:59
+        E) CRANE ERECTED APRX 80M SW OF LOPT
+        PSN: 480242N 0142331E
+        ELEV: 344M/1129FT AMSL
+        MAX HGT: 32M/105FT AGL
+        OBST DAY MARKED: NO
+        OBST NIGHT MARKED: NO
+
+        CONTENT WILL BE INCORPORATED IN AIP SUP
+
+
+    +   NTM: B2510/26
+        A) LOCATION: LOVV
+        B) FROM: 17 Nov 2026 16:47                             C) TO: 25 Feb 2027 15:00
+        E) OBSTACLE LIGHTS OF WINDMILLPARK 'GROSS SIERNING' OUT OF SERVICE.
+        LOCATION: MELK / DISTRICT SANKT POELTEN
+        COORDINATES: 481109N 0152628E
+        ELEV: 551M/1806FT AMSL
+        MAX HGT: 250M/820FT AGL
+        DAY MARKING: YES
+
+
+    +   NTM: B2509/26
+        A) LOCATION: LOXA
+        B) FROM: 18 Nov 2026 06:00                             C) TO: 15 Feb 2027 15:00
+        E) CRANE ERECTED AT LIEZEN PSN 473411N0141413E
+        HGT ABOVE GND: 30M/99FT AGL
+        ELEV: 698M/2290FT AMSL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+
+
+    +   NTM: B2508/26
+        A) LOCATION: LOVV
+        B) FROM: 27 Nov 2026 00:01                             C) TO: 28 Jan 2027 23:59
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                         Page 9 of 12
+        E) OBSTACLE LIGHTS OF WINDMILLPARK 'INNING-HAINDORF' OUT OF SERVICE.
+        LOCATION: MELK / DISTRICT SANKT POELTEN
+        COORDINATES: 4811N 01527E
+        ELEV: 447M/1467FT AMSL
+        MAX HGT: 160M/525FT AGL
+        DAY MARKING: YES
+
+
+    +   NTM: B2484/26
+        A) LOCATION: LOLW
+        B) FROM: 14 Nov 2026 09:47                            C) TO: 18 Dec 2026 17:00
+        E) CRANE ERECTED WITHIN FINAL RWY 26R AT OBERHARTSTRASSE 11 4600 WELS
+        COORDINATES: 481102N 0140318E
+        ELEV: 343M/1125FT AMSL
+        MAX HGT: 27M/89FT AGL
+        OBSTACLE DAY AND NIGHT MARKED
+
+
+    +   NTM: B2453/26
+        A) LOCATION: LOVV
+        B) FROM: 12 Nov 2026 06:00                            C) TO: 10 Feb 2027 12:00
+        D) SCHEDULE: DAILY 0600-1800
+        E) UAS BVLOS FLIGHTS IN SPECIFIC CATEGORY WILL TAKE PLACE IN THE
+        AREA
+        OF KOELNBREIN RESERVOIR.
+        DRONE EQUIPPED WITH FLARM TRANSPONDER AND RECEIVER.
+        INFO: VUM VERFAHREN UMWELT MANAGEMENT GMBH,
+        XXXXXXXXXXXXX(XX)XXX.XX.XX, TEL +XX XX XXX XXXXX.
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL115
+
+    +   NTM: B2452/26
+        A) LOCATION: LOVV
+        B) FROM: 12 Nov 2026 06:00                            C) TO: 10 Feb 2027 12:00
+        D) SCHEDULE: DAILY 0600-1800
+        E) UAS BVLOS FLIGHTS IN SPECIFIC CATEGORY WILL TAKE PLACE IN THE
+        AREA
+        OF STILLUP RESERVOIR. DRONE EQUIPPED WITH FLARM TRANSPONDER AND
+        RECEIVER.
+        INFO: VUM VERFAHREN UMWELT MANAGEMENT GMBH,
+        XXXXXXXXXXXXX(XX)XXX.XX.XX, TEL +XX XX XXX XXXXX.
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL115
+
+    +   NTM: B2432/26
+        A) LOCATION: LOXA
+        B) FROM: 10 Nov 2026 16:21                            C) TO: 08 Feb 2027 15:00
+        E) CRANE ERECTED AT IRDNING PSN 473021N0140612E
+        HGT ABOVE GND: 30M/99FT AGL
+        ELEV: 696M/2284FT AMSL
+        OBST DAY MARKED: NO
+        OBST NIGHT MARKED: NO
+
+
+    +   NTM: B2392/26
+        A) LOCATION: LOXZ
+        B) FROM: 04 Nov 2026 06:44                            C) TO: 29 Jan 2027 11:30
+        E) TOWERCRANE ERECTED AREA ZELTWEG KINDERGARTEN-FARRACH.
+        PSN: 471146N 0144412E
+        HGT: 28M/92FT AGL
+        MAX ELEV: 709M/2326FT AMSL
+        OBSTACLE DAY AND NGT MARKED
+
+
+    +   NTM: B2365/26
+        A) LOCATION: LOIG
+        B) FROM: 05 Nov 2026 06:00                            C) TO: 03 Feb 2027 23:59
+        E) CRANE ERECTED AT HLP LOIG
+        PSN: 471153N 0094635E (APRX 370M SW OF HLP)
+        ELEV: 599M/1966FT AMSL
+        MAX HGT: 35M/115FT AGL
+
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                        Page 10 of 12
+        OBST DAY MARKED: NO
+        OBST NIGHT MARKED: YES
+
+        CONTENT WILL BE INCORPORATED IN AIP SUP
+
+
+    +   NTM: B2360/26
+        A) LOCATION: LOVV
+        B) FROM: 30 Oct 2026 08:21                            C) TO: 28 Jan 2027 12:00
+        E) OBSTACLE LIGHTS OF RADIO MAST 'FIRSTKOPF BEI AFLENZ' OUT OF
+        SERVICE.
+        LOCATION: AFLENZ / DISTRICT BRUCK-MUERZZUSCHLAG
+        COORDINATES: 473339N 0151638E
+        ELEV: 1270M/4165FT AMSL
+        MAX HGT: 80M/262FT AGL
+        DAY MARKING: YES
+
+
+    +   NTM: B2330/26
+        A) LOCATION: LOIV
+        B) FROM: 02 Nov 2026 05:00                            C) TO: 29 Jan 2027 15:00
+        E) TOOLS ERECTED FOR CONSTRUCTION WORK BELOW SOUTHERN APPROACH
+        SECTOR
+        OF HLP LOIV.
+        PSN: 470936N 0103537E
+        ELEV: 795M/2609FT
+
+
+    +   NTM: B2257/26
+        A) LOCATION: LOVV
+        B) FROM: 19 Oct 2026 06:51                            C) TO: 19 Jan 2027 11:00
+        E) WIND MEASURING MAST 'VENET' ERECTED
+        LOCATION: FLIESS - LANDECK
+        PSN: 470852N 0103823E
+        ELEV: 2299M/7543FT AMSL
+        MAX HGT: 101M/332FT AGL
+        OBST DAY MARKED: YES
+        OBST NIGHT MARKED: YES
+        CONTENT WILL BE INCORPORATED IN AIP SUP.
+
+
+    +   NTM: B2235/26
+        A) LOCATION: LOVV
+        B) FROM: 16 Oct 2026 05:30                            C) TO: 14 Jan 2027 18:00
+        D) SCHEDULE: OCT 16-OCT 24 0530-1700, OCT 25-JAN 14 0630-1800
+        E) UAS BVLOS FLIGHTS IN SPECIFIC CATEGORY IN THE AREA OF JAUNTAL
+        ALONG THE HIGH VOLTAGE POWER LINE.
+        DRONE HAS BEEN EQUIPPED WITH FLARM TRANSPONDER AND RECEIVER.
+        PSN: 463900N 0144855E
+        RADIUS: 4000M
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL022
+
+
+    +   NTM: B2196/26
+        A) LOCATION: LOXT
+        B) FROM: 12 Oct 2026 06:00                            C) TO: 18 Dec 2026 23:59
+        E) CRANE ERECTED AT AREA LANGENLEBARN-UNTERAIGEN
+        PSN: 481958N 0160754E
+        ELEV: 203M/667FT AMSL
+        MAX HGT: 30M/99FT AGL
+        OBST DAY AND NIGHT MARKED
+
+
+    +   NTM: B2130/26
+        A) LOCATION: LOVV
+        B) FROM: 02 Oct 2026 09:51                            C) TO: 21 Dec 2026 23:59
+        D) SCHEDULE: MON TUE WED THU FRI 0000-SR SS-2359, SAT SUN H24
+        E) UNMANNED AIRCRAFT FLIGHT WILL TAKE PLACE AT AREA PORSCHE WIENER
+        NEUSTADT WITHIN LATERAL LIMITS OF:
+        N474755 E0161321 - N474752 E0161325 -
+        N474722 E0161228 - N474725 E0161225 -
+        N474755 E0161321
+        ALTITUDE: 60M/197FT AGL
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                        Page 11 of 12
+        TEL OPR: XXXXXXXXXXXX
+        SS AND SR REF AIP AUSTRIA GEN 2.7-12 WIEN
+        F) LOWER LIMIT: GND
+        G) UPPER LIMIT: FL012
+
+
+    +   NTM: B2127/26
+        A) LOCATION: LOVV
+        B) FROM: 05 Oct 2026 00:01                             C) TO: 30 Dec 2026 23:59
+        E) TEMPORARY CABLEWAY FOR MATERIAL TRANSPORT ERECTED AREA
+        IMST - KARRES/ARZL
+        BOTTOM STATION           SUMMIT STATION
+        471302N 0104606E         471307N 0104609E
+                    ELEV AT THE BASE:
+        713M/2339FT AMSL        770M/2527FT AMSL
+        MAX HGT: 38M/125FT AGL
+        LENGTH OF CABLEWAY APRX: 169M
+        NIGHT MARKING: NO
+        DAY MARKING : YES
+        CONTENT WILL BE INCORPORATED IN AIP SUP
+
+
+    +   NTM: B0844/26
+        A) LOCATION: EDMM LOVV
+        B) FROM: 26 Nov 2026 00:00                             C) TO: 17 Feb 2027 23:59
+        E) SIGNIFICANT POINT BRENO FRA RELEVANCE CHANGED:
+        (E) EDMM SOUTH: 2230 (2130)-0400 (0300).
+        (E) EDUU EAST: H24.
+        REF AIP ENR 4.4-7 WEF 26 NOV 2026.
+
+
+    *   NTM: M5563/24
+        A) LOCATION: LIMM LOVV
+        B) FROM: 11 Nov 2024 09:28                             C) TO:
+        E) LOW FLYING ZONE BOAT NORD PO OBSTACLES
+        NEW OBST ERECTED:
+        - CABLEWAY IDENT '46245'
+        PSN COORD (WGS-84) 464739N 110515E / 464751N 110431E
+        HGT AGL 196FT ELEV AMSL 6682FT. NGT SGL NOT PROVIDED
+        - CABLEWAY IDENT '46246'
+        PSN COORD (WGS-84) 464739N 110515E / 464754N 110436E
+        HGT AGL 196FT ELEV AMSL 6489FT. NGT SGL NOT PROVIDED
+        REF MILAIP ENR 5.4.1
+        ITEM 2 HORIZONTAL OBSTRUCTIONS (HIGHER THAN 148 FT)
+
+
+
+
+                                               End of briefing
+    Briefing includes all NOTAM available. All Trigger NOTAM are valid only for two weeks. For the publication
+    of ECAC States, please consult also the PAMS application.
+
+
+
+
+Generated at 2026-12-16 08:13 UTC                                                                    Page 12 of 12
+

@@ -1,0 +1,5 @@
+#!/usr/bin/with-contenv bashio
+# Startet den NOTAM-Abruf. Optionen liest das Programm selbst aus /data/options.json.
+export ADDON_VERSION="$(bashio::addon.version)"
+bashio::log.info "NOTAM LOAU ${ADDON_VERSION} startet"
+exec python3 /app/notam.py

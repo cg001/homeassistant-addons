@@ -1,0 +1,3 @@
+#!/usr/bin/with-contenv bashio
+# Bei einem Absturz nicht hängen bleiben: s6 startet den Dienst neu.
+bashio::log.warning "NOTAM-Abruf beendet (Code ${1}), Neustart folgt"
